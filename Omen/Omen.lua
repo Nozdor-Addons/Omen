@@ -105,6 +105,8 @@ local defaults = {
 			FontSize = 10,
 			Classes = {
 				DEATHKNIGHT = true,
+				DEMONHUNTER = true,
+				MONK = true,
 				DRUID = true,
 				HUNTER = true,
 				MAGE = true,
@@ -209,6 +211,8 @@ for i = 1, 40 do
 end
 local showClassesOptionTable = {
 	DEATHKNIGHT = L["DEATHKNIGHT"],
+	DEMONHUNTER = L["DEMONHUNTER"],
+	MONK = L["MONK"],
 	DRUID = L["DRUID"],
 	HUNTER = L["HUNTER"],
 	MAGE = L["MAGE"],
