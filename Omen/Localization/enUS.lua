@@ -126,6 +126,7 @@ L["SHOW_CLASSES_DESC"] = "Show Omen threat bars for the following classes. The c
 L["Show bars for these classes"] = true
 L["DEATHKNIGHT"] = "Death Knight"
 L["DEMONHUNTER"] = "Demon Hunter"
+L["MONK"] = "Monk"
 L["DRUID"] = "Druid"
 L["HUNTER"] = "Hunter"
 L["MAGE"] = "Mage"

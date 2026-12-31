@@ -14,6 +14,7 @@
 ## X-Category: Combat
 ## X-ConfigMode: true
 ## X-Nozdor-DemonHunter: 1
+## X-Nozdor-Monk: 1
 ## SavedVariables: Omen3DB
 ## X-Curse-Packaged-Version: v3.0.9
 ## X-Curse-Project-Name: Omen Threat Meter
